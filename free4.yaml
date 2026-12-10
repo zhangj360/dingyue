@@ -78,7 +78,7 @@ rule-providers:
     国内直播: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/zhangj360/rules/refs/heads/main/live_direct.yaml', interval: 86400, path: ./ruleset/live_direct.yaml }
     海外直播: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/zhangj360/rules/refs/heads/main/live_proxy.yaml', interval: 86400, path: ./ruleset/live_proxy.yaml }    
     国内直连: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/zhangj360/rules/refs/heads/main/direct.yaml', interval: 86400, path: ./ruleset/cn_direct.yaml }
-    广告拦截: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/zhangj360/rules/refs/heads/main/reject.yaml', interval: 86400, path: ./ruleset/reject.yaml }
+    广告拦截: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/zhangj360/rules/refs/heads/main/no-ads.yaml', interval: 86400, path: ./ruleset/no-ads.yaml }
 rules:
     - 'IP-CIDR,1.1.1.1/32,节点选择,no-resolve'
     - 'IP-CIDR,8.8.8.8/32,节点选择,no-resolve'
